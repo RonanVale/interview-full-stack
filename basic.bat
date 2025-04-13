@@ -56,7 +56,7 @@ set words[49]=aurorae
 :: verbs for realistic commit messages
 
 
-set year=2023
+set year=2025
 
 
 for /L %%i in (1,1,182) do (
